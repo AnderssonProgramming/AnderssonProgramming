@@ -337,6 +337,7 @@ Labs, projects and notes from every course I've taken at ECI, public so the next
 <a href="https://github.com/AnderssonProgramming/CVDS"><img src="https://img.shields.io/badge/CVDS-Software_Development_Lifecycle-0B1510?style=flat-square&labelColor=0E9F7E" alt="CVDS: Software Development Lifecycle"/></a>
 <a href="https://github.com/AnderssonProgramming/ARSW"><img src="https://img.shields.io/badge/ARSW-Software_Architecture-0B1510?style=flat-square&labelColor=0E9F7E" alt="ARSW: Software Architecture"/></a>
 <a href="https://github.com/AnderssonProgramming/AREP"><img src="https://img.shields.io/badge/AREP-Enterprise_Architecture-0B1510?style=flat-square&labelColor=0E9F7E" alt="AREP: Enterprise Architecture"/></a>
+<a href="https://github.com/AnderssonProgramming/IETI"><img src="https://img.shields.io/badge/IETI-Innovation_%26_Entrepreneurship_with_IT-0B1510?style=flat-square&labelColor=0E9F7E" alt="IETI: Innovation & Entrepreneurship with IT"/></a>
 </td>
 </tr>
 <tr>
